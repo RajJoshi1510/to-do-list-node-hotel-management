@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Grand Oasis | Elite Hotel Management</title>
+    <link rel="stylesheet" href="/public/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <h1>The Grand Oasis</h1>
+    <p>Management & Excellence Dashboard</p>
+</header>
+
+<section class="operations-grid">
+    <div class="stat-card">
+        <i class="fas fa-bed"></i>
+        <h3>Rooms</h3>
+        <p>128 Total Units</p>
+    </div>
+    <div class="stat-card">
+        <i class="fas fa-concierge-bell"></i>
+        <h3>Service</h3>
+        <p>Active Requests: 14</p>
+    </div>
+    <div class="stat-card">
+        <i class="fas fa-utensils"></i>
+        <h3>Kitchen</h3>
+        <p>Dinner Prep Active</p>
+    </div>
+    <div class="stat-card">
+        <i class="fas fa-users"></i>
+        <h3>Staff</h3>
+        <p>42 On Duty</p>
+    </div>
+</section>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Luxury Standards</h2>
+        <p>Maintaining a 5-star experience requires meticulous attention to detail. This dashboard allows the management team to coordinate seamlessly across all departments, ensuring that guest satisfaction remains our top priority.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Luxury Hotel">
+</section>
+
+<section class="todo">
+    <h2><i class="fas fa-tasks"></i> Operational Tasks</h2>
+    <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Describe the task (e.g., Suite 501 Floral Arrangement)">
+        <select id="taskCategory">
+            <option value="Housekeeping">Housekeeping</option>
+            <option value="Front Desk">Front Desk</option>
+            <option value="Food & Beverage">Food & Beverage</option>
+            <option value="Maintenance">Maintenance</option>
+            <option value="Events">Events</option>
+        </select>
+        <button class="add-btn" onclick="addTask()">Assign Task</button>
+    </div>
+    <ul id="taskList"></ul>
+</section>
+
+<section class="info">
+    <!-- <img src="" alt="Hotel Concierge"> -->
+    <div class="info-content">
+        <h2>Department Synergy</h2>
+        <p>Effective communication is the backbone of elite hospitality. Whether it's a maintenance fix in the east wing or a special request from a VIP suite, every task added here is tracked to completion in real-time.</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 The Grand Oasis Luxury Group. Powered by Elite Node Management.</p>
+    <div style="margin-top: 20px; font-size: 1.5rem;">
+        <i class="fab fa-facebook"></i> &nbsp; <i class="fab fa-instagram"></i> &nbsp; <i class="fab fa-twitter"></i>
+    </div>
+</footer>
+
+<script src="/public/script.js"></script>
+</body>
+</html>
